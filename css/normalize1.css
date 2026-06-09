@@ -1,32 +1,43 @@
-html {
-    box-sizing: border-box;
-    font-size: 62.5%; /* Translates 1rem to 10px, matching Skeleton's base */
-  }
-  
+
   *, *:before, *:after {
     box-sizing: inherit;
     margin: 0;
     padding: 0;
   }
   
-body {
-    font-size: 1.5em; /* Matches Skeleton's 15px base */
-    line-height: 1.6;
-    font-weight: 400;
-  }
   body {
     margin: 0;
   }
-  button, input, select, textarea {
+
+  button,
+  input,
+  optgroup,
+  select,
+  textarea {
+    color: inherit; 
+    font: inherit; 
+    margin: 0; 
+  }
+  /* button, input, select, textarea {
     font-family: inherit;
     font-size: 100%;
     line-height: 1.15;
     margin: 0;
+  } */
+
+  button {
+    overflow: visible;
   }
   textarea {
     overflow: auto;
   }
-
+  input {
+    line-height: normal;
+  }
+  h1 {
+    font-size: 2em;
+    margin: 0.67em 0;
+  }
   /**---------------------------------------------
   article,
   aside,
@@ -65,11 +76,6 @@ body {
   
   dfn {
     font-style: italic;
-  }
-
-  h1 {
-    font-size: 2em;
-    margin: 0.67em 0;
   }
   
   small {
@@ -122,20 +128,7 @@ body {
     font-size: 1em;
   }
   
-  button,
-  input,
-  optgroup,
-  select,
-  textarea {
-    color: inherit; 
-    font: inherit; 
-    margin: 0; 
-  }
-
-  button {
-    overflow: visible;
-  }
-
+ 
   button,
   select {
     text-transform: none;
@@ -159,10 +152,6 @@ body {
     padding: 0;
   }
   
-  input {
-    line-height: normal;
-  }
-
   input[type="checkbox"],
   input[type="radio"] {
     box-sizing: border-box; 
@@ -188,10 +177,6 @@ body {
   legend {
     border: 0; 
     padding: 0; 
-  }
- 
-  textarea {
-    overflow: auto;
   }
 
   optgroup {
