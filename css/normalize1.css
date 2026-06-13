@@ -38,7 +38,51 @@
     font-size: 2em;
     margin: 0.67em 0;
   }
-  /**---------------------------------------------
+  button,
+  select {
+    text-transform: none;
+  }
+  button,
+  html input[type="button"], 
+  input[type="reset"],
+  input[type="submit"] {
+    cursor: pointer; 
+  }
+  fieldset {
+    border: 1px solid #c0c0c0;
+    margin: 0 2px;
+    padding: 0.35em 0.625em 0.75em;
+  }
+
+  legend {
+    border: 0; 
+    padding: 0; 
+  }
+
+  optgroup {
+    font-weight: bold;
+  }
+
+  table {
+    border-collapse: collapse;
+    border-spacing: 0;
+  }
+  
+  td,
+  th {
+    padding: 0;
+  }
+
+  b,
+  strong {
+    font-weight: bold;
+  }
+  input[type="checkbox"],
+  input[type="radio"] {
+    box-sizing: border-box; 
+    padding: 0; 
+  }
+  /** --------------------------------------
   article,
   aside,
   details,
@@ -69,10 +113,7 @@
     outline: 0;
   }
  
-  b,
-  strong {
-    font-weight: bold;
-  }
+  
   
   dfn {
     font-style: italic;
@@ -129,17 +170,9 @@
   }
   
  
-  button,
-  select {
-    text-transform: none;
-  }
+  
  
-  button,
-  html input[type="button"], 
-  input[type="reset"],
-  input[type="submit"] {
-    cursor: pointer; 
-  }
+  
 
   button[disabled],
   html input[disabled] {
@@ -152,11 +185,7 @@
     padding: 0;
   }
   
-  input[type="checkbox"],
-  input[type="radio"] {
-    box-sizing: border-box; 
-    padding: 0; 
-  }
+  
  
   input[type="number"]::-webkit-inner-spin-button,
   input[type="number"]::-webkit-outer-spin-button {
@@ -168,28 +197,5 @@
     -webkit-appearance: none;
   }
   
-  fieldset {
-    border: 1px solid #c0c0c0;
-    margin: 0 2px;
-    padding: 0.35em 0.625em 0.75em;
-  }
-
-  legend {
-    border: 0; 
-    padding: 0; 
-  }
-
-  optgroup {
-    font-weight: bold;
-  }
-
-  table {
-    border-collapse: collapse;
-    border-spacing: 0;
-  }
   
-  td,
-  th {
-    padding: 0;
-  }
   **/
